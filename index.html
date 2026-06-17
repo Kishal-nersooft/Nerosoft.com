@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nerosoft Solutions — Certified Odoo Gold Partner providing ERP implementation, custom software development, and digital transformation services.">
+  <meta name="keywords" content="Odoo ERP, software development, business automation, digital transformation, Nerosoft Solutions">
+  <meta name="author" content="Nerosoft Solutions (Pvt) Ltd.">
+  <title>Nerosoft Solutions | Odoo ERP & Software Development</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Quicksand:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Swiper -->
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Cursor Glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <!-- REPLACE: Use local logo asset if preferred -->
+        <img src="https://nerosoftsolutions.com/wp-content/uploads/2025/12/Nerosoft-Logo-03.png" alt="Nerosoft Solutions" class="nav-logo" width="160" height="40">
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#odoo-solutions">Odoo Solutions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#industries">Industries</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary btn-nav ripple-btn">Book Consultation</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-aurora"></div>
+      <div class="gradient-blob blob-1"></div>
+      <div class="gradient-blob blob-2"></div>
+      <div class="gradient-blob blob-3"></div>
+      <div class="gradient-blob blob-4"></div>
+      <canvas id="heroParticles" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="container hero-container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 hero-content">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-glow"></span>
+            <span class="eyebrow-dot"></span>
+            <span class="eyebrow-text">Certified Odoo Gold Partner</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-title-top">Transform Your</span>
+            <span class="hero-title-gradient">Business Future</span>
+            <span class="hero-title-bottom">With <em>Intelligent</em> Software</span>
+          </h1>
+
+          <p class="hero-caveat">The smarter way to scale →</p>
+
+          <p class="hero-subtitle">
+            Enterprise-grade ERP implementation, custom software engineering, and digital transformation — engineered for companies that demand excellence.
+          </p>
+
+          <div class="hero-stats-row">
+            <div class="hero-stat">
+              <span class="hero-stat-num">150+</span>
+              <span class="hero-stat-label">Projects</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">80+</span>
+              <span class="hero-stat-label">Clients</span>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat">
+              <span class="hero-stat-num">8+</span>
+              <span class="hero-stat-label">Years</span>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-glow btn-lg ripple-btn">
+              Get Started
+              <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="#services" class="btn btn-ghost btn-lg ripple-btn">
+              <i class="bi bi-play-circle"></i>
+              Explore Services
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-logos">
+              <span class="trust-pill"><i class="bi bi-shield-check"></i> Enterprise Ready</span>
+              <span class="trust-pill"><i class="bi bi-award"></i> Odoo Gold Partner</span>
+              <span class="trust-pill"><i class="bi bi-globe2"></i> Global Delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 hero-visual">
+          <div class="hero-visual-glow"></div>
+          <div class="hero-orbit"></div>
+          <div class="dashboard-mockup" id="dashboardMockup">
+            <div class="mockup-glow-border"></div>
+            <div class="mockup-frame">
+              <div class="mockup-header">
+                <div class="mockup-dots"><span></span><span></span><span></span></div>
+                <span class="mockup-title">
+                  <i class="bi bi-activity"></i> Nerosoft Command Center
+                </span>
+                <span class="mockup-live"><span class="live-dot"></span> Live</span>
+              </div>
+              <div class="mockup-body">
+                <div class="mockup-sidebar">
+                  <div class="sidebar-item active" title="Dashboard"><i class="bi bi-grid-1x2"></i></div>
+                  <div class="sidebar-item"><i class="bi bi-bar-chart"></i></div>
+                  <div class="sidebar-item"><i class="bi bi-people"></i></div>
+                  <div class="sidebar-item"><i class="bi bi-gear"></i></div>
+                </div>
+                <div class="mockup-main">
+                  <div class="mockup-kpis">
+                    <div class="kpi-chip"><span class="kpi-val">$2.4M</span><span class="kpi-lbl">Revenue</span></div>
+                    <div class="kpi-chip accent"><span class="kpi-val">+24%</span><span class="kpi-lbl">Growth</span></div>
+                    <div class="kpi-chip"><span class="kpi-val">98%</span><span class="kpi-lbl">Uptime</span></div>
+                  </div>
+                  <div class="chart-area">
+                    <svg viewBox="0 0 300 100" class="revenue-chart">
+                      <defs>
+                        <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stop-color="#3b9eff" stop-opacity="0.5"/>
+                          <stop offset="100%" stop-color="#3b9eff" stop-opacity="0"/>
+                        </linearGradient>
+                        <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
+                          <stop offset="0%" stop-color="#3b9eff"/>
+                          <stop offset="50%" stop-color="#00e5ff"/>
+                          <stop offset="100%" stop-color="#a78bfa"/>
+                        </linearGradient>
+                      </defs>
+                      <path d="M0,70 L25,55 L50,60 L75,40 L100,45 L125,30 L150,35 L175,20 L200,25 L225,15 L250,10 L275,8 L300,5 L300,100 L0,100Z" fill="url(#chartGrad)"/>
+                      <polyline class="chart-line" points="0,70 25,55 50,60 75,40 100,45 125,30 150,35 175,20 200,25 225,15 250,10 275,8 300,5" fill="none" stroke="url(#lineGrad)" stroke-width="2.5"/>
+                    </svg>
+                  </div>
+                  <div class="mockup-widgets">
+                    <div class="widget-row"><span>ERP Modules</span><div class="widget-bar" style="--w:88%"></div></div>
+                    <div class="widget-row"><span>Automation</span><div class="widget-bar" style="--w:72%"></div></div>
+                    <div class="widget-row"><span>Integration</span><div class="widget-bar" style="--w:95%"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="float-card float-card-1">
+              <div class="float-icon"><i class="bi bi-graph-up-arrow"></i></div>
+              <div>
+                <span class="float-value">+24.5%</span>
+                <span class="float-label">Revenue Growth</span>
+              </div>
+            </div>
+            <div class="float-card float-card-2">
+              <div class="float-icon"><i class="bi bi-cpu"></i></div>
+              <div>
+                <span class="float-value">98%</span>
+                <span class="float-label">Automation</span>
+              </div>
+            </div>
+            <div class="float-card float-card-3">
+              <div class="float-icon"><i class="bi bi-lightning-charge"></i></div>
+              <div>
+                <span class="float-value">1.2K</span>
+                <span class="float-label">Active Users</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Odoo ERP</span><span class="marquee-dot">◆</span>
+        <span>Custom Development</span><span class="marquee-dot">◆</span>
+        <span>Digital Transformation</span><span class="marquee-dot">◆</span>
+        <span>Business Automation</span><span class="marquee-dot">◆</span>
+        <span>Cloud Solutions</span><span class="marquee-dot">◆</span>
+        <span>Enterprise Security</span><span class="marquee-dot">◆</span>
+        <span>Odoo ERP</span><span class="marquee-dot">◆</span>
+        <span>Custom Development</span><span class="marquee-dot">◆</span>
+        <span>Digital Transformation</span><span class="marquee-dot">◆</span>
+        <span>Business Automation</span><span class="marquee-dot">◆</span>
+        <span>Cloud Solutions</span><span class="marquee-dot">◆</span>
+        <span>Enterprise Security</span><span class="marquee-dot">◆</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TRUSTED PARTNER ==================== -->
+  <section class="section partner-section" id="about">
+    <div class="partner-bg" aria-hidden="true">
+      <div class="partner-orb partner-orb-1"></div>
+      <div class="partner-orb partner-orb-2"></div>
+      <div class="partner-orb partner-orb-3"></div>
+      <div class="partner-grid"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-header text-center partner-header" data-aos="fade-up">
+        <span class="section-label partner-label">
+          <span class="partner-label-gold"></span>
+          Official Partnership
+        </span>
+        <h2 class="section-title partner-title">
+          Nerosoft <span class="partner-connector">×</span> <span class="odoo-wordmark">Odoo</span>
+        </h2>
+        <p class="caveat-accent">Certified Gold Partner · Powered by Odoo</p>
+      </div>
+
+      <div class="partner-showcase glass-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-5">
+            <div class="partner-visual">
+              <div class="partner-visual-glow"></div>
+
+              <div class="partner-ecosystem">
+                <div class="partner-module-row partner-module-row-top">
+                  <div class="partner-module-pill" title="CRM" style="--float-delay: 0s">
+                    <img src="https://raw.githubusercontent.com/odoo/odoo/18.0/addons/crm/static/description/icon.png" alt="CRM" width="28" height="28" loading="lazy">
+                    <span>CRM</span>
+                  </div>
+                  <div class="partner-module-pill" title="Accounting" style="--float-delay: -0.6s">
+                    <img src="https://raw.githubusercontent.com/odoo/odoo/18.0/addons/account/static/description/icon.png" alt="Accounting" width="28" height="28" loading="lazy">
+                    <span>Accounting</span>
+                  </div>
+                  <div class="partner-module-pill" title="Sales" style="--float-delay: -1.2s">
+                    <img src="https://raw.githubusercontent.com/odoo/odoo/18.0/addons/sale/static/description/icon.png" alt="Sales" width="28" height="28" loading="lazy">
+                    <span>Sales</span>
+                  </div>
+                  <div class="partner-module-pill" title="Inventory" style="--float-delay: -1.8s">
+                    <img src="https://raw.githubusercontent.com/odoo/odoo/18.0/addons/stock/static/description/icon.png" alt="Inventory" width="28" height="28" loading="lazy">
+                    <span>Inventory</span>
+                  </div>
+                  <div class="partner-module-pill" title="HR" style="--float-delay: -2.4s">
+                    <img src="https://raw.githubusercontent.com/odoo/odoo/18.0/addons/hr/static/description/icon.png" alt="HR" width="28" height="28" loading="lazy">
+                    <span>HR</span>
+                  </div>
+                </div>
+
+                <div class="partner-bridge">
+                  <div class="partner-logo-node nerosoft-node floating-partner" data-tilt>
+                    <div class="partner-logo-frame gold-shiny-frame">
+                      <img src="https://nerosoftsolutions.com/wp-content/uploads/2025/12/Nerosoft-Logo-03.png" alt="Nerosoft Solutions" width="140" height="36">
+                      <span class="gold-shimmer"></span>
+                    </div>
+                  </div>
+
+                  <div class="partner-connection" aria-hidden="true">
+                    <div class="connection-track">
+                      <div class="connection-line"></div>
+                      <div class="connection-pulse"></div>
+                      <div class="connection-dot"></div>
+                    </div>
+                  </div>
+
+                  <div class="partner-logo-node odoo-node floating-partner floating-partner-delay" data-tilt>
+                    <div class="partner-logo-frame">
+                      <img src="https://nerosoftsolutions.com/wp-content/uploads/2025/11/odoo-gold-200.png" alt="Odoo Gold Partner" width="140" height="70">
+                    </div>
+                  </div>
+                </div>
+
+                <div class="partner-module-row partner-module-row-bottom">
+                  <div class="partner-module-pill" title="Purchasing" style="--float-delay: -3s">
+                    <img src="https://raw.githubusercontent.com/odoo/odoo/18.0/addons/purchase/static/description/icon.png" alt="Purchasing" width="28" height="28" loading="lazy">
+                    <span>Purchasing</span>
+                  </div>
+                  <div class="partner-module-pill" title="MRP" style="--float-delay: -3.6s">
+                    <img src="https://raw.githubusercontent.com/odoo/odoo/18.0/addons/mrp/static/description/icon.png" alt="MRP" width="28" height="28" loading="lazy">
+                    <span>MRP</span>
+                  </div>
+                  <div class="partner-module-pill" title="Project" style="--float-delay: -4.2s">
+                    <img src="https://raw.githubusercontent.com/odoo/odoo/18.0/addons/project/static/description/icon.png" alt="Project" width="28" height="28" loading="lazy">
+                    <span>Project</span>
+                  </div>
+                  <div class="partner-module-pill" title="Website" style="--float-delay: -4.8s">
+                    <img src="https://raw.githubusercontent.com/odoo/odoo/18.0/addons/website/static/description/icon.png" alt="Website" width="28" height="28" loading="lazy">
+                    <span>Website</span>
+                  </div>
+                  <div class="partner-module-pill" title="Point of Sale" style="--float-delay: -5.4s">
+                    <img src="https://raw.githubusercontent.com/odoo/odoo/18.0/addons/point_of_sale/static/description/icon.png" alt="Point of Sale" width="28" height="28" loading="lazy">
+                    <span>POS</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="partner-content">
+              <p class="section-desc partner-desc">As a <strong class="odoo-highlight">certified Odoo Gold Partner</strong>, Nerosoft delivers end-to-end ERP solutions — from discovery and implementation to customization, migration, and long-term support.</p>
+
+              <div class="partner-cert-row">
+                <div class="partner-cert glass-card">
+                  <span class="cert-icon cert-gold"><i class="bi bi-award-fill"></i></span>
+                  <div>
+                    <strong>Gold Partner</strong>
+                    <small>Official Odoo Certification</small>
+                  </div>
+                </div>
+                <div class="partner-cert glass-card">
+                  <span class="cert-icon cert-purple"><i class="bi bi-patch-check-fill"></i></span>
+                  <div>
+                    <strong>Certified Experts</strong>
+                    <small>Odoo-trained consultants</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="partner-modules">
+                <span class="partner-module-tag">Implementation</span>
+                <span class="partner-module-tag">Customization</span>
+                <span class="partner-module-tag">Migration</span>
+                <span class="partner-module-tag">Integration</span>
+                <span class="partner-module-tag">Support</span>
+              </div>
+
+              <div class="row g-3 partner-stats">
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="150">
+                  <div class="partner-stat glass-card">
+                    <span class="partner-stat-num" data-count="150">0</span><span class="partner-stat-suffix">+</span>
+                    <span class="partner-stat-label">Projects</span>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+                  <div class="partner-stat glass-card">
+                    <span class="partner-stat-num" data-count="80">0</span><span class="partner-stat-suffix">+</span>
+                    <span class="partner-stat-label">Clients</span>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="250">
+                  <div class="partner-stat glass-card">
+                    <span class="partner-stat-num" data-count="8">0</span><span class="partner-stat-suffix">+</span>
+                    <span class="partner-stat-label">Years</span>
+                  </div>
+                </div>
+                <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+                  <div class="partner-stat glass-card">
+                    <span class="partner-stat-num" data-count="60">0</span><span class="partner-stat-suffix">+</span>
+                    <span class="partner-stat-label">ERP Deployments</span>
+                  </div>
+                </div>
+              </div>
+
+              <a href="#odoo-solutions" class="btn btn-partner ripple-btn">
+                Explore Odoo Solutions
+                <i class="bi bi-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SERVICES ==================== -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">What We Do</span>
+        <h2 class="section-title">Our Services</h2>
+        <p class="caveat-accent">Built for growth</p>
+        <!-- <p class="section-desc mx-auto">Comprehensive technology solutions tailored to accelerate your digital transformation journey.</p> -->
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="bi bi-box-seam"></i></div>
+            <h3>Odoo ERP Solutions</h3>
+            <p>Full-suite ERP implementation, customization, migration, and ongoing support for your business.</p>
+            <ul class="service-tags">
+              <li>Implementation</li><li>Customization</li><li>Migration</li><li>Support</li>
+            </ul>
+            <a href="#contact" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="bi bi-code-slash"></i></div>
+            <h3>Custom Software Development</h3>
+            <p>Bespoke software solutions engineered to solve your unique business challenges at scale.</p>
+            <a href="#contact" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="bi bi-window-stack"></i></div>
+            <h3>Web Application Development</h3>
+            <p>Modern, responsive web applications built with cutting-edge technologies and best practices.</p>
+            <a href="#contact" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="bi bi-phone"></i></div>
+            <h3>Mobile Application Development</h3>
+            <p>Native and cross-platform mobile apps that deliver exceptional user experiences.</p>
+            <a href="#contact" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="bi bi-diagram-3"></i></div>
+            <h3>Business Process Automation</h3>
+            <p>Streamline workflows and eliminate manual tasks with intelligent automation solutions.</p>
+            <a href="#contact" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <!-- <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="bi bi-cloud"></i></div>
+            <h3>Cloud Solutions</h3>
+            <p>Scalable cloud infrastructure and migration services for modern enterprises.</p>
+            <a href="#contact" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div> -->
+        <div class="col-md-6 col-lg-4 mx-auto" data-aos="fade-up" data-aos-delay="400">
+          <div class="service-card glass-card">
+            <div class="service-icon"><i class="bi bi-headset"></i></div>
+            <h3>IT Consulting</h3>
+            <p>Strategic technology consulting to align your IT investments with business objectives.</p>
+            <a href="#contact" class="service-link">Learn more <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY CHOOSE ==================== -->
+  <section class="section why-section">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">Why Nerosoft</span>
+        <h2 class="section-title">Why Choose Nerosoft</h2>
+        <p class="caveat-accent">Digital Transformation Experts</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-patch-check"></i></div>
+            <h4>Certified Experts</h4>
+            <p>Our team holds official Odoo certifications and industry-recognized credentials.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-box-seam"></i></div>
+            <h4>Odoo Expertise</h4>
+            <p>Deep domain knowledge across all Odoo modules and industry verticals.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-lightning"></i></div>
+            <h4>Agile Development</h4>
+            <p>Iterative delivery with transparent communication and rapid time-to-value.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-arrows-angle-expand"></i></div>
+            <h4>Scalable Solutions</h4>
+            <p>Architecture designed to grow with your business from startup to enterprise.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-shield-lock"></i></div>
+            <h4>Enterprise Security</h4>
+            <p>Bank-grade security practices protecting your data and business operations.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="bi bi-life-preserver"></i></div>
+            <h4>Continuous Support</h4>
+            <p>24/7 dedicated support ensuring your systems run smoothly around the clock.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INDUSTRIES ==================== -->
+  <section class="section industries-section" id="industries">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">Sectors</span>
+        <h2 class="section-title">Industries We Serve</h2>
+      </div>
+      <div class="industries-grid">
+        <div class="industry-card" data-aos="zoom-in" data-aos-delay="100">
+          <i class="bi bi-building-gear"></i>
+          <h4>Manufacturing</h4>
+        </div>
+        <div class="industry-card" data-aos="zoom-in" data-aos-delay="150">
+          <i class="bi bi-shop"></i>
+          <h4>Retail</h4>
+        </div>
+        <div class="industry-card" data-aos="zoom-in" data-aos-delay="200">
+          <i class="bi bi-heart-pulse"></i>
+          <h4>Healthcare</h4>
+        </div>
+        <div class="industry-card" data-aos="zoom-in" data-aos-delay="250">
+          <i class="bi bi-truck"></i>
+          <h4>Logistics</h4>
+        </div>
+        <div class="industry-card" data-aos="zoom-in" data-aos-delay="300">
+          <i class="bi bi-mortarboard"></i>
+          <h4>Education</h4>
+        </div>
+        <div class="industry-card" data-aos="zoom-in" data-aos-delay="350">
+          <i class="bi bi-bank"></i>
+          <h4>Finance</h4>
+        </div>
+        <div class="industry-card" data-aos="zoom-in" data-aos-delay="400">
+          <i class="bi bi-cart3"></i>
+          <h4>E-commerce</h4>
+        </div>
+        <div class="industry-card" data-aos="zoom-in" data-aos-delay="450">
+          <i class="bi bi-cup-hot"></i>
+          <h4>Hospitality</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ODOO SOLUTIONS ==================== -->
+  <section class="section odoo-section" id="odoo-solutions">
+    <div class="odoo-bg">
+      <div class="gradient-blob blob-odoo"></div>
+    </div>
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <span class="section-label">Odoo Ecosystem</span>
+          <h2 class="section-title text-white">Official Odoo-focused Business Solutions</h2>
+          <p class="caveat-accent light">Built for growth</p>
+          <p class="section-desc text-white-50">From CRM to manufacturing, we implement and customize every Odoo module to fit your unique business processes.</p>
+          <div class="odoo-modules">
+            <span class="odoo-module-tag">Odoo ERP</span>
+            <span class="odoo-module-tag">CRM</span>
+            <span class="odoo-module-tag">Accounting</span>
+            <span class="odoo-module-tag">Inventory</span>
+            <span class="odoo-module-tag">HR</span>
+            <span class="odoo-module-tag">Sales</span>
+            <span class="odoo-module-tag">Purchasing</span>
+            <span class="odoo-module-tag">Manufacturing</span>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="workflow-illustration" id="workflowIllustration">
+            <svg class="workflow-svg" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#1581fa"/>
+                  <stop offset="100%" stop-color="#714B67"/>
+                </linearGradient>
+              </defs>
+              <!-- Connection Lines -->
+              <path class="workflow-line" d="M100,200 L200,100" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
+              <path class="workflow-line" d="M200,100 L350,100" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
+              <path class="workflow-line" d="M350,100 L500,200" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
+              <path class="workflow-line" d="M100,200 L200,300" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
+              <path class="workflow-line" d="M200,300 L350,300" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
+              <path class="workflow-line" d="M350,300 L500,200" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
+              <path class="workflow-line" d="M200,100 L200,300" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
+              <path class="workflow-line" d="M350,100 L350,300" stroke="url(#lineGrad)" stroke-width="2" fill="none"/>
+            </svg>
+            <div class="workflow-node node-center"><i class="bi bi-box-seam"></i><span>ERP Core</span></div>
+            <div class="workflow-node node-1"><i class="bi bi-people"></i><span>CRM</span></div>
+            <div class="workflow-node node-2"><i class="bi bi-calculator"></i><span>Accounting</span></div>
+            <div class="workflow-node node-3"><i class="bi bi-boxes"></i><span>Inventory</span></div>
+            <div class="workflow-node node-4"><i class="bi bi-person-badge"></i><span>HR</span></div>
+            <div class="workflow-node node-5"><i class="bi bi-cart-check"></i><span>Sales</span></div>
+            <div class="workflow-node node-6"><i class="bi bi-building-gear"></i><span>Mfg</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== DEVELOPMENT PROCESS ==================== -->
+  <section class="section process-section">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">How We Work</span>
+        <h2 class="section-title">Development Process</h2>
+      </div>
+      <div class="timeline-wrapper" data-aos="fade-up">
+        <div class="timeline-track">
+          <div class="timeline-progress" id="timelineProgress"></div>
+        </div>
+        <div class="timeline-steps">
+          <div class="timeline-step active" data-step="1">
+            <div class="step-dot"></div>
+            <h5>Discovery</h5>
+            <p>Understanding your business needs and goals</p>
+          </div>
+          <div class="timeline-step" data-step="2">
+            <div class="step-dot"></div>
+            <h5>Planning</h5>
+            <p>Strategic roadmap and architecture design</p>
+          </div>
+          <div class="timeline-step" data-step="3">
+            <div class="step-dot"></div>
+            <h5>Design</h5>
+            <p>UI/UX and system design blueprints</p>
+          </div>
+          <div class="timeline-step" data-step="4">
+            <div class="step-dot"></div>
+            <h5>Development</h5>
+            <p>Agile sprints with continuous delivery</p>
+          </div>
+          <div class="timeline-step" data-step="5">
+            <div class="step-dot"></div>
+            <h5>Testing</h5>
+            <p>Rigorous QA and user acceptance testing</p>
+          </div>
+          <div class="timeline-step" data-step="6">
+            <div class="step-dot"></div>
+            <h5>Deployment</h5>
+            <p>Seamless launch and go-live support</p>
+          </div>
+          <div class="timeline-step" data-step="7">
+            <div class="step-dot"></div>
+            <h5>Support</h5>
+            <p>Ongoing maintenance and optimization</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PORTFOLIO ==================== -->
+  <section class="section portfolio-section" id="portfolio">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">Our Work</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="swiper portfolio-swiper" data-aos="fade-up">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="project-card">
+              <!-- REPLACE: Insert actual project image -->
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80" alt="ERP Dashboard Project" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-tag">Odoo ERP</span>
+                <h4>Enterprise ERP Implementation</h4>
+                <p>Full-scale Odoo deployment for a manufacturing company with 500+ users.</p>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80" alt="Analytics Platform" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-tag">Web App</span>
+                <h4>Business Analytics Platform</h4>
+                <p>Real-time dashboard and reporting solution for retail chain operations.</p>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80" alt="Mobile App Development" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-tag">Mobile</span>
+                <h4>Field Service Mobile App</h4>
+                <p>Cross-platform mobile solution for logistics and field operations.</p>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="project-card">
+              <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=800&q=80" alt="Automation Project" loading="lazy">
+              <div class="project-overlay">
+                <span class="project-tag">Automation</span>
+                <h4>Workflow Automation Suite</h4>
+                <p>End-to-end business process automation reducing manual work by 70%.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-pagination"></div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== VIDEO SHOWCASE ==================== -->
+  <section class="section video-section" id="videos">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">Portfolio Videos</span>
+        <h2 class="section-title">See Nerosoft In Action</h2>
+        <p class="section-desc mx-auto">Watch our solutions come to life through real project demonstrations.</p>
+      </div>
+      <div class="row g-4 video-grid">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="video-card glass-card">
+            <!-- REPLACE: Insert actual Nerosoft project video -->
+            <div class="video-wrapper">
+              <video class="lazy-video" muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&q=80" data-src="https://assets.mixkit.co/videos/preview/mixkit-software-developer-working-on-code-screen-close-up-1728-large.mp4">
+              </video>
+              <div class="video-overlay glass-card">
+                <span class="video-play"><i class="bi bi-play-fill"></i></span>
+              </div>
+            </div>
+            <div class="video-info">
+              <span class="video-category">Odoo ERP</span>
+              <h4>ERP Implementation Demo</h4>
+              <p>Complete walkthrough of our Odoo ERP deployments.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="video-card glass-card">
+            <div class="video-wrapper">
+              <video class="lazy-video" muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80" data-src="https://assets.mixkit.co/videos/preview/mixkit-group-of-people-in-a-business-meeting-4315-large.mp4">
+              </video>
+              <div class="video-overlay glass-card">
+                <span class="video-play"><i class="bi bi-play-fill"></i></span>
+              </div>
+            </div>
+            <div class="video-info">
+              <span class="video-category">Consulting</span>
+              <h4>Digital Transformation</h4>
+              <p>How we help businesses navigate their digital journey.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="video-card glass-card">
+            <div class="video-wrapper">
+              <video class="lazy-video" muted loop playsinline preload="none" poster="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80" data-src="https://assets.mixkit.co/videos/preview/mixkit-hands-of-a-programmer-working-on-a-laptop-4288-large.mp4">
+              </video>
+              <div class="video-overlay glass-card">
+                <span class="video-play"><i class="bi bi-play-fill"></i></span>
+              </div>
+            </div>
+            <div class="video-info">
+              <span class="video-category">Development</span>
+              <h4>Custom Software Build</h4>
+              <p>Behind the scenes of our agile development workflow.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TEAM GALLERY ==================== -->
+  <section class="section team-section" id="team">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">Our People</span>
+        <h2 class="section-title">Meet The Team</h2>
+        <p class="caveat-accent">The minds behind the magic</p>
+      </div>
+      <div class="row g-4 mb-5 team-stats-row">
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="team-stat glass-card">
+            <span class="stat-number" data-count="25">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Team Members</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="team-stat glass-card">
+            <span class="stat-number" data-count="150">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Projects Delivered</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="team-stat glass-card">
+            <span class="stat-number" data-count="8">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Years of Experience</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="400">
+          <div class="team-stat glass-card">
+            <span class="stat-number" data-count="98">0</span><span class="stat-suffix">%</span>
+            <span class="stat-label">Client Satisfaction</span>
+          </div>
+        </div>
+      </div>
+      <div class="masonry-gallery" id="teamGallery">
+        <!-- REPLACE: Insert actual Nerosoft team photos -->
+        <div class="masonry-item tall" data-aos="fade-up" data-aos-delay="100">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&q=80" alt="Team collaboration" loading="lazy">
+          <div class="masonry-overlay"><span>Team Collaboration</span></div>
+        </div>
+        <div class="masonry-item" data-aos="fade-up" data-aos-delay="200">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=600&q=80" alt="Client meeting" loading="lazy">
+          <div class="masonry-overlay"><span>Client Meetings</span></div>
+        </div>
+        <div class="masonry-item wide" data-aos="fade-up" data-aos-delay="300">
+          <img src="https://images.unsplash.com/photo-1531489875319-5a5c8a4e8f3e?w=800&q=80" alt="Office workspace" loading="lazy">
+          <div class="masonry-overlay"><span>Our Workspace</span></div>
+        </div>
+        <div class="masonry-item" data-aos="fade-up" data-aos-delay="400">
+          <img src="https://images.unsplash.com/photo-1515187028965-36f224fafae8?w=600&q=80" alt="Workshop session" loading="lazy">
+          <div class="masonry-overlay"><span>Workshops</span></div>
+        </div>
+        <div class="masonry-item tall" data-aos="fade-up" data-aos-delay="500">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&q=80" alt="Team event" loading="lazy">
+          <div class="masonry-overlay"><span>Team Events</span></div>
+        </div>
+        <div class="masonry-item" data-aos="fade-up" data-aos-delay="600">
+          <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600&q=80" alt="Development team" loading="lazy">
+          <div class="masonry-overlay"><span>Dev Team</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" aria-label="Close lightbox"><i class="bi bi-x-lg"></i></button>
+    <img src="" alt="Gallery preview" id="lightboxImg">
+  </div>
+
+  <!-- ==================== LIFE AT NEROSOFT ==================== -->
+  <section class="section culture-section" id="culture">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">Culture</span>
+        <h2 class="section-title">Life At Nerosoft</h2>
+      </div>
+      <div class="culture-layout">
+        <div class="culture-main" data-aos="fade-right">
+          <!-- REPLACE: Insert actual office/culture hero image -->
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1000&q=80" alt="Life at Nerosoft office" loading="lazy">
+          <div class="culture-main-overlay">
+            <h3>Where Innovation Meets Collaboration</h3>
+            <p>Building the future of business technology, one solution at a time.</p>
+          </div>
+        </div>
+        <div class="culture-values">
+          <div class="value-card glass-card floating-card" data-aos="fade-up" data-aos-delay="100">
+            <i class="bi bi-lightbulb"></i>
+            <h5>Innovation</h5>
+            <p>Pushing boundaries with creative technology solutions.</p>
+          </div>
+          <div class="value-card glass-card floating-card" data-aos="fade-up" data-aos-delay="200">
+            <i class="bi bi-people"></i>
+            <h5>Collaboration</h5>
+            <p>Teamwork that drives exceptional results.</p>
+          </div>
+          <div class="value-card glass-card floating-card" data-aos="fade-up" data-aos-delay="300">
+            <i class="bi bi-star"></i>
+            <h5>Excellence</h5>
+            <p>Delivering quality in every line of code.</p>
+          </div>
+          <div class="value-card glass-card floating-card" data-aos="fade-up" data-aos-delay="400">
+            <i class="bi bi-heart"></i>
+            <h5>Customer Success</h5>
+            <p>Your growth is our ultimate measure of success.</p>
+          </div>
+        </div>
+      </div>
+      <div class="row g-4 mt-4 culture-grid">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="culture-img-card">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=600&q=80" alt="Learning sessions" loading="lazy">
+            <span>Learning Sessions</span>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="culture-img-card">
+            <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&q=80" alt="Company events" loading="lazy">
+            <span>Company Events</span>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="culture-img-card">
+            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=600&q=80" alt="Office environment" loading="lazy">
+            <span>Office Environment</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SOCIAL MEDIA ==================== -->
+  <section class="section social-section" id="insights">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">Stay Connected</span>
+        <h2 class="section-title">Latest Insights & Updates</h2>
+      </div>
+      <div class="bento-grid">
+        <!-- REPLACE: Insert actual social media post content -->
+        <div class="bento-item bento-large glass-card floating-social" data-aos="fade-up" data-aos-delay="100">
+          <div class="bento-platform"><i class="bi bi-linkedin"></i> LinkedIn</div>
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=700&q=80" alt="LinkedIn post" loading="lazy">
+          <div class="bento-content">
+            <p>Excited to announce our latest Odoo ERP implementation for a leading manufacturing company! 🚀</p>
+            <div class="bento-stats">
+              <span><i class="bi bi-heart"></i> 245</span>
+              <span><i class="bi bi-chat"></i> 32</span>
+              <span><i class="bi bi-share"></i> 18</span>
+            </div>
+          </div>
+        </div>
+        <div class="bento-item glass-card floating-social" data-aos="fade-up" data-aos-delay="200">
+          <div class="bento-platform"><i class="bi bi-facebook"></i> Facebook</div>
+          <img src="https://images.unsplash.com/photo-1515187028965-36f224fafae8?w=400&q=80" alt="Facebook post" loading="lazy">
+          <div class="bento-content">
+            <p>Join our upcoming webinar on Digital Transformation with Odoo ERP.</p>
+            <div class="bento-stats">
+              <span><i class="bi bi-heart"></i> 128</span>
+              <span><i class="bi bi-chat"></i> 15</span>
+            </div>
+          </div>
+        </div>
+        <div class="bento-item glass-card floating-social" data-aos="fade-up" data-aos-delay="300">
+          <div class="bento-platform"><i class="bi bi-instagram"></i> Instagram</div>
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=400&q=80" alt="Instagram post" loading="lazy">
+          <div class="bento-content">
+            <p>Team building day! Great minds, greater teamwork. 💪</p>
+            <div class="bento-stats">
+              <span><i class="bi bi-heart"></i> 312</span>
+              <span><i class="bi bi-chat"></i> 24</span>
+            </div>
+          </div>
+        </div>
+        <div class="bento-item bento-wide glass-card floating-social" data-aos="fade-up" data-aos-delay="400">
+          <div class="bento-platform"><i class="bi bi-youtube"></i> YouTube</div>
+          <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=700&q=80" alt="YouTube video" loading="lazy">
+          <div class="bento-content">
+            <p>Watch: Complete Guide to Odoo ERP Implementation — From Planning to Go-Live</p>
+            <div class="bento-stats">
+              <span><i class="bi bi-eye"></i> 2.4K views</span>
+              <span><i class="bi bi-hand-thumbs-up"></i> 186</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="text-center mt-5" data-aos="fade-up">
+        <a href="https://www.linkedin.com/company/nerosoft-solutions/" target="_blank" rel="noopener" class="btn btn-primary btn-lg ripple-btn">Follow Nerosoft Across Platforms</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section testimonials-section">
+    <div class="container">
+      <div class="section-header text-center" data-aos="fade-up">
+        <span class="section-label">Testimonials</span>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+    </div>
+    <div class="testimonials-marquee" data-aos="fade-up">
+        <div class="testimonials-track">
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"Nerosoft transformed our entire operations with Odoo ERP. Their expertise and dedication exceeded our expectations at every stage."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="James Mitchell" loading="lazy">
+              <div>
+                <strong>James Mitchell</strong>
+                <span>CEO, TechManufacture Ltd.</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"The custom software solution delivered by Nerosoft streamlined our workflow by 60%. Truly a world-class development partner."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Sarah Chen" loading="lazy">
+              <div>
+                <strong>Sarah Chen</strong>
+                <span>CTO, RetailMax Group</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"From discovery to deployment, the Nerosoft team demonstrated exceptional professionalism. Our Odoo migration was seamless."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="David Rodriguez" loading="lazy">
+              <div>
+                <strong>David Rodriguez</strong>
+                <span>Operations Director, LogiFlow</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"Their Odoo accounting module integration saved us countless hours. Nerosoft understood our finance workflows from day one."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Priya Sharma" loading="lazy">
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>CFO, FinEdge Solutions</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"The mobile app Nerosoft built for our field teams is intuitive, fast, and reliable. Our on-site productivity jumped immediately."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Marcus Thompson" loading="lazy">
+              <div>
+                <strong>Marcus Thompson</strong>
+                <span>Director, BuildRight Construction</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"Nerosoft delivered a compliant healthcare ERP that our clinicians actually enjoy using. Support has been outstanding throughout."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&q=80" alt="Elena Volkov" loading="lazy">
+              <div>
+                <strong>Elena Volkov</strong>
+                <span>Head of IT, MedCare Systems</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card" aria-hidden="true">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"Nerosoft transformed our entire operations with Odoo ERP. Their expertise and dedication exceeded our expectations at every stage."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="" loading="lazy">
+              <div>
+                <strong>James Mitchell</strong>
+                <span>CEO, TechManufacture Ltd.</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card" aria-hidden="true">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"The custom software solution delivered by Nerosoft streamlined our workflow by 60%. Truly a world-class development partner."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="" loading="lazy">
+              <div>
+                <strong>Sarah Chen</strong>
+                <span>CTO, RetailMax Group</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card" aria-hidden="true">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"From discovery to deployment, the Nerosoft team demonstrated exceptional professionalism. Our Odoo migration was seamless."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="" loading="lazy">
+              <div>
+                <strong>David Rodriguez</strong>
+                <span>Operations Director, LogiFlow</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card" aria-hidden="true">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"Their Odoo accounting module integration saved us countless hours. Nerosoft understood our finance workflows from day one."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="" loading="lazy">
+              <div>
+                <strong>Priya Sharma</strong>
+                <span>CFO, FinEdge Solutions</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card" aria-hidden="true">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"The mobile app Nerosoft built for our field teams is intuitive, fast, and reliable. Our on-site productivity jumped immediately."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="" loading="lazy">
+              <div>
+                <strong>Marcus Thompson</strong>
+                <span>Director, BuildRight Construction</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card glass-card" aria-hidden="true">
+            <div class="testimonial-rating">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="testimonial-text">"Nerosoft delivered a compliant healthcare ERP that our clinicians actually enjoy using. Support has been outstanding throughout."</p>
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=100&q=80" alt="" loading="lazy">
+              <div>
+                <strong>Elena Volkov</strong>
+                <span>Head of IT, MedCare Systems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- ==================== CTA ==================== -->
+  <section class="section cta-section" id="contact">
+    <div class="cta-bg">
+      <div class="gradient-mesh cta-mesh"></div>
+      <div class="gradient-blob blob-cta-1"></div>
+      <div class="gradient-blob blob-cta-2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content text-center" data-aos="zoom-in">
+        <h2 class="cta-title">Ready To Digitally Transform Your Business?</h2>
+        <p class="caveat-accent light">Let's build something amazing together</p>
+        <p class="cta-desc">Partner with Nerosoft Solutions and unlock the full potential of intelligent software for your enterprise.</p>
+        <div class="cta-actions">
+          <a href="mailto:info@nerosoftsolutions.com" class="btn btn-light btn-lg ripple-btn">Schedule Consultation</a>
+          <a href="tel:+94767949581" class="btn btn-outline-light btn-lg ripple-btn">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <img src="https://nerosoftsolutions.com/wp-content/uploads/2025/12/Nerosoft-Logo-03.png" alt="Nerosoft Solutions" class="footer-logo mb-3" width="160" height="40">
+          <p class="footer-desc">Nerosoft Solutions is a certified Odoo Gold Partner delivering enterprise-grade ERP implementations, custom software development, and digital transformation services.</p>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/company/nerosoft-solutions/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.facebook.com/nerosoftsolutions" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.youtube.com/@NeroSoft-Solutions" target="_blank" rel="noopener" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <h5>Services</h5>
+          <ul class="footer-links">
+            <li><a href="#services">Odoo ERP</a></li>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Mobile Apps</a></li>
+            <li><a href="#services">Automation</a></li>
+            <li><a href="#services">IT Consulting</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-4">
+          <h5>Contact Details</h5>
+          <ul class="footer-contact">
+            <li><i class="bi bi-geo-alt"></i> Colombo, Sri Lanka</li>
+            <li><i class="bi bi-envelope"></i> <a href="mailto:info@nerosoftsolutions.com">info@nerosoftsolutions.com</a></li>
+            <li><i class="bi bi-telephone"></i> <a href="tel:+94767949581">+94 76 794 9581</a></li>
+          </ul>
+          <form class="newsletter-form mt-4" id="newsletterForm">
+            <h6>Newsletter</h6>
+            <div class="input-group">
+              <input type="email" class="form-control" placeholder="Your email address" required aria-label="Email for newsletter">
+              <button class="btn btn-primary ripple-btn" type="submit">Subscribe</button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nerosoft Solutions (Pvt) Ltd. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
